@@ -2,7 +2,7 @@
 
 This is a mechanical design and SolidWorks CAD project originally made during the **UK Space Design Competition (UKSDC)** which was refined in a second iteration. The system provides a pressurized and deployable crew transfer tunnel capable of a **5:1 expansion ratio** (~600mm collapsed to 3000mm deployed) while maintaining a completely flat floor surface.
 
-A mechanical design and SolidWorks CAD project originally conceived for the **UK Space Design Competition (UKSDC)** and refined through a second engineering iteration. The system provides a pressurized, deployable crew transfer tunnel capable of a **5:1 expansion ratio** (`600 mm` stowed to `3000 mm` deployed) while maintaining a completely flush walking/equipment floor surface.
+A mechanical design and SolidWorks CAD project originally conceived for the **UK Space Design Competition (UKSDC)** and refined through a second engineering iteration. The system provides a pressurized, deployable crew transfer tunnel capable of a **5:1 expansion ratio** (600 mm stowed to 3000 mm deployed) while maintaining a completely flush walking/equipment floor surface.
 
 ---
 
